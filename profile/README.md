@@ -1,9 +1,5 @@
 <div align="center">
 
-<img src="assets/ZS.png" alt="ZEMA Studios" width="760">
-
-# ZEMA STUDIOS
-
 ### Tools for filmmakers. Ideas brought to life.
 
 **ZEMA Studios** is a filmmaking-led studio developing thoughtful tools that help creators turn early ideas into finished stories.
